@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">tUx</string>
+    <string name="fgs_channel_name">Terminal Session</string>
+    <string name="fgs_channel_description">Keeps active tUx shell sessions running in the background.</string>
+    <string name="fgs_notification_title">tUx session active</string>
+    <string name="fgs_notification_text">%1$d active terminal session(s) running</string>
+    <string name="fgs_action_stop">Stop</string>
+    <string name="fgs_special_use_subtype">User-initiated persistent terminal shell sessions</string>
+</resources>
